@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
+| [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 ## Math
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
+| [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 | [2802-find-the-punishment-number-of-an-integer](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2802-find-the-punishment-number-of-an-integer) |
 ## Hash Table
 |  |
