@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1537-maximum-score-after-splitting-a-string) |
 | [2358-number-of-ways-to-split-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2358-number-of-ways-to-split-array) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0633-sum-of-square-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0633-sum-of-square-numbers) |
 ## Quicksort
 |  |
@@ -164,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
