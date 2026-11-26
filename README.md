@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0633-sum-of-square-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0633-sum-of-square-numbers) |
