@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0904-fruit-into-baskets) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1387-find-elements-in-a-contaminated-binary-tree) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0633-sum-of-square-numbers) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
