@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 | [2358-number-of-ways-to-split-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2358-number-of-ways-to-split-array) |
 | [2448-count-number-of-bad-pairs](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2448-count-number-of-bad-pairs) |
@@ -227,4 +228,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0152-maximum-product-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 <!---LeetCode Topics End-->
