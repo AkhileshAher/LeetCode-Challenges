@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
+| [1480-running-sum-of-1d-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1480-running-sum-of-1d-array) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1537-maximum-score-after-splitting-a-string) |
 | [2358-number-of-ways-to-split-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2358-number-of-ways-to-split-array) |
 ## Array
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
+| [1480-running-sum-of-1d-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1480-running-sum-of-1d-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 | [2358-number-of-ways-to-split-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2358-number-of-ways-to-split-array) |
