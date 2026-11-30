@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0020-valid-parentheses) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3447-clear-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3447-clear-digits) |
@@ -256,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0986-interval-list-intersections) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
