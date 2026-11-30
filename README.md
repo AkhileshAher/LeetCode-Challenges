@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1537-maximum-score-after-splitting-a-string) |
 | [3309-count-prefix-and-suffix-pairs-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3309-count-prefix-and-suffix-pairs-i) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [3447-clear-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3447-clear-digits) |
 ## Sorting
 |  |
