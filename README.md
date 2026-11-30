@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1537-maximum-score-after-splitting-a-string) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3447-clear-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3447-clear-digits) |
 ## Sorting
 |  |
