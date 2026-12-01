@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
+| [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
 | [0202-happy-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0202-happy-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [2448-count-number-of-bad-pairs](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2448-count-number-of-bad-pairs) |
 ## Stack
@@ -260,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
