@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2358-number-of-ways-to-split-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2358-number-of-ways-to-split-array) |
 | [2448-count-number-of-bad-pairs](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2448-count-number-of-bad-pairs) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3309-count-prefix-and-suffix-pairs-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3309-count-prefix-and-suffix-pairs-i) |
 | [3434-find-the-number-of-distinct-colors-among-the-balls](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3434-find-the-number-of-distinct-colors-among-the-balls) |
 ## Trie
