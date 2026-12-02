@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0704-binary-search) |
@@ -336,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
