@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1539-kth-missing-positive-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1539-kth-missing-positive-number) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
 | [2358-number-of-ways-to-split-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2358-number-of-ways-to-split-array) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1539-kth-missing-positive-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1539-kth-missing-positive-number) |
 ## Quicksort
 |  |
 | ------- |
