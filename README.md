@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1477-product-of-the-last-k-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1477-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1201-ugly-number-iii) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Quicksort
 |  |
