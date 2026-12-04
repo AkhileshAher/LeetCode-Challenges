@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1537-maximum-score-after-splitting-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1537-maximum-score-after-splitting-a-string) |
 | [3309-count-prefix-and-suffix-pairs-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3309-count-prefix-and-suffix-pairs-i) |
 | [3447-clear-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3447-clear-digits) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0986-interval-list-intersections) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
