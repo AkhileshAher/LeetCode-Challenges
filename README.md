@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0918-maximum-sum-circular-subarray) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0860-lemonade-change) |
 | [2509-minimize-xor](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2509-minimize-xor) |
 ## Bit Manipulation
 |  |
