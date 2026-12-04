@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
+| [0131-palindrome-partitioning](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0131-palindrome-partitioning) |
 | [0383-ransom-note](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0409-longest-palindrome) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0131-palindrome-partitioning) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1819-construct-the-lexicographically-largest-valid-sequence](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1819-construct-the-lexicographically-largest-valid-sequence) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0053-maximum-subarray) |
+| [0131-palindrome-partitioning](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
