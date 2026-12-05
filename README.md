@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0287-find-the-duplicate-number) |
+| [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0503-next-greater-element-ii) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0409-longest-palindrome) |
+| [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0860-lemonade-change) |
 | [2509-minimize-xor](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2509-minimize-xor) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
+| [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0152-maximum-product-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
