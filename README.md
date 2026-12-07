@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0540-single-element-in-a-sorted-array) |
+| [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0724-find-pivot-index) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0973-k-closest-points-to-origin) |
 | [2434-design-a-number-container-system](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2434-design-a-number-container-system) |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
+| [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0633-sum-of-square-numbers) |
+| [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
@@ -308,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0633-sum-of-square-numbers) |
+| [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0875-koko-eating-bananas) |
@@ -336,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0904-fruit-into-baskets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 ## Pigeonhole Principle
