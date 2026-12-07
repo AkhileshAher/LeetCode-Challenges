@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
 | [0287-find-the-duplicate-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0076-minimum-window-substring) |
 | [0202-happy-number](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0202-happy-number) |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0409-longest-palindrome) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [2434-design-a-number-container-system](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2434-design-a-number-container-system) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
 ## Ordered Set
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
@@ -209,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
@@ -336,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -430,4 +436,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
