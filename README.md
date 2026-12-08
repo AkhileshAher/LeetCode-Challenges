@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0540-single-element-in-a-sorted-array) |
+| [0621-task-scheduler](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0704-binary-search) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
+| [0621-task-scheduler](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0860-lemonade-change) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
+| [0621-task-scheduler](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0904-fruit-into-baskets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0904-fruit-into-baskets) |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
+| [0621-task-scheduler](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
@@ -212,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
+| [0621-task-scheduler](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
@@ -243,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
+| [0621-task-scheduler](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
