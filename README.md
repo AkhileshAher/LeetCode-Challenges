@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
+| [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0844-backspace-string-compare](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0678-valid-parenthesis-string) |
+| [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0860-lemonade-change) |
 | [2509-minimize-xor](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2509-minimize-xor) |
 ## Bit Manipulation
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
+| [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0904-fruit-into-baskets](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0904-fruit-into-baskets) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [1189-maximum-number-of-balloons](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1189-maximum-number-of-balloons) |
@@ -176,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
+| [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2434-design-a-number-container-system](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2434-design-a-number-container-system) |
@@ -204,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0387-first-unique-character-in-a-string) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
+| [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [1160-letter-tile-possibilities](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1160-letter-tile-possibilities) |
 | [1189-maximum-number-of-balloons](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1189-maximum-number-of-balloons) |
 | [2448-count-number-of-bad-pairs](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2448-count-number-of-bad-pairs) |
@@ -234,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
+| [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0977-squares-of-a-sorted-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
