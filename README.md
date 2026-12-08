@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1046-last-stone-weight](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1046-last-stone-weight) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2434-design-a-number-container-system](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2434-design-a-number-container-system) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
