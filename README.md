@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0496-next-greater-element-i) |
+| [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0409-longest-palindrome) |
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
 | [0678-valid-parenthesis-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0860-lemonade-change) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/AkhileshAher/LeetCode-Challenges/tree/master/0767-reorganize-string) |
